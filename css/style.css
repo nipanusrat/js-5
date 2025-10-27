@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+.inputdata{
+    width: 300px;
+    margin: 0 auto;
+}
+
+input{
+    margin-top: 50px;
+    padding: 25px, 35px;
+    border: 4px solid tan;
+    border-radius: 10px;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    box-sizing: border-box;
+    height: 60px;
+    
+}
+
+
+button{
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 70px;
+    background: tan;
+    margin-top: 20px;
+    
+}
